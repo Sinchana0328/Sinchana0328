@@ -73,6 +73,10 @@ A simple calculator built with HTML for basic arithmetic operations.
 A Jupyter Notebook-based project exploring data analysis and experimentation.
 🔗 [OceanF](https://github.com/Sinchana0328/OceanF)
 
+### 10. OpenCode
+A collection of dependency-free web pages built with HTML, CSS, and JavaScript, featuring a personal portfolio and a one-week study planner.
+🔗 [opencode](https://github.com/Sinchana0328/opencode)
+
 ---
 
 ## 🌐 Connect With Me
