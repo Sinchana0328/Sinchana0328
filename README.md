@@ -77,6 +77,22 @@ A Jupyter Notebook-based project exploring data analysis and experimentation.
 A collection of dependency-free web pages built with HTML, CSS, and JavaScript, featuring a personal portfolio and a one-week study planner.
 🔗 [opencode](https://github.com/Sinchana0328/opencode)
 
+### 11. AgentProof
+A Python-based, contract-driven testing framework for verifying AI agent behaviour and environment state.
+🔗 [Agentproof](https://github.com/Sinchana0328/Agentproof)
+
+### 12. Repo4
+An empty repository with no files added yet.
+🔗 [Repo4](https://github.com/Sinchana0328/Repo4)
+
+### 13. Test Repo
+A test repository containing a test file.
+🔗 [test-repo](https://github.com/Sinchana0328/test-repo)
+
+### 14. GitHub Profile
+The GitHub profile repository containing this profile README.
+🔗 [Sinchana0328](https://github.com/Sinchana0328/Sinchana0328)
+
 ---
 
 ## 🌐 Connect With Me
